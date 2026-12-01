@@ -1,0 +1,37 @@
+Big Tech's Growing Grip: How a Handful of Companies Came to Shape Daily Life
+
+By Staff Writer
+
+SILICON VALLEY, Calif. — Open a smartphone on any given morning and the story of modern technology unfolds in a few taps. An alarm app wakes you, a search engine answers a question about the weather, a social network shows you what friends did last night, and an online retailer reminds you that something in your cart is waiting. Behind nearly every one of those moments sits one of a small group of companies: Apple, Amazon, Alphabet's Google, Facebook, and Microsoft.
+
+Together, these firms have become so large and so embedded in everyday routines that "Big Tech" has turned into shorthand for a new kind of corporate power. Their combined market value runs into the trillions of dollars, their products reach billions of people, and their decisions about software design, data collection and content rules affect how the world shops, works, communicates and even votes.
+
+A Business Built on Scale
+
+What sets these companies apart from the giants of earlier eras is the role scale plays in their success. Many digital services get better the more people use them. A social network is only useful if your friends are on it. A search engine improves as it learns from more queries. An online marketplace attracts more sellers when it has more buyers, and more buyers when it has more sellers. Economists call these "network effects," and they tend to reward whoever gets big first.
+
+The result is a pattern familiar across the industry: a company wins a dominant position in one area, then uses the resources, data and customer relationships it has gained to expand into others. A search company builds a mobile operating system and a video platform. A bookseller becomes a cloud computing provider and a maker of smart speakers. A computer company turns into a retailer of music, apps and financial services.
+
+The Price of "Free"
+
+Much of what consumers use from these firms costs nothing in dollars. Email, maps, search and social networking are offered without a subscription fee, supported largely by advertising. In exchange, companies gather detailed information about what users read, buy, watch and where they go, which allows advertisers to target messages with a precision that traditional media could never match.
+
+Privacy advocates argue that most people do not fully understand how much information they surrender or how it is used. Surveys have repeatedly found that users express concern about data collection even as they continue to rely on the services. Companies, for their part, say that personalization makes products more useful and that users are given tools to manage their settings.
+
+Calls for Scrutiny
+
+That tension has fueled a growing debate among lawmakers, regulators and academics about whether existing rules are suited to the digital age. Antitrust law in the United States has long focused on whether consumers pay higher prices. Critics say that standard fits poorly with companies whose products are free, and they argue that harm can show up instead as reduced competition, fewer start-ups and diminished innovation.
+
+European authorities have taken a more aggressive approach, introducing sweeping data protection rules and imposing sizable fines on several large platforms. In Washington, hearings featuring technology executives have become a regular feature, with members of both parties voicing concerns, though often for different reasons. Some worry about market power, others about how platforms moderate speech, and others about the handling of personal data.
+
+Defenders Point to Benefits
+
+Supporters of the industry say the criticism overlooks the real gains these companies have delivered. Services that once required expensive software or specialized equipment are now available to anyone with a phone. Small businesses can reach customers across the globe through online marketplaces, and cloud computing has lowered the cost of starting a company. The sector is also a major employer and a leading source of research spending, particularly in artificial intelligence and cloud infrastructure.
+
+Industry representatives also warn that heavy-handed regulation could slow innovation and hand an advantage to foreign competitors, particularly in China, where a separate set of technology giants is growing rapidly.
+
+An Unsettled Future
+
+How the relationship between Big Tech and society will evolve remains an open question. Some analysts expect a gradual tightening of rules around privacy and competition, while others believe market forces and new technologies will eventually challenge today's leaders, as they have in the past. Few people, though, expect the debate to fade.
+
+What is clear is that the companies at the center of it have moved well beyond their origins as scrappy start-ups. They are now institutions, and like other powerful institutions before them, they are being asked to answer for the influence they hold.
