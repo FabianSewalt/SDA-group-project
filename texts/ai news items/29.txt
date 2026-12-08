@@ -1,0 +1,41 @@
+Weak Passwords Remain the Easiest Way In for Hackers, Experts Warn
+
+Despite years of high-profile data breaches, millions of people still rely on simple, reused passwords, leaving personal and corporate data exposed.
+
+In an age when a single stolen login can unlock a person's email, bank account, and social media profiles, security experts say one of the oldest problems in cybersecurity is also one of the most stubborn: people keep choosing bad passwords.
+
+Annual studies of leaked credentials consistently show the same culprits at the top of the list. Strings such as "123456," "password," and "qwerty" appear year after year among the most commonly used passwords in the world, even as data breaches grow larger and more frequent. For security professionals, the persistence of these habits is both frustrating and costly.
+
+"Attackers don't always need sophisticated tools," said one security consultant who works with small and mid-sized businesses. "In many cases they simply try the passwords people are most likely to have chosen. It works far more often than anyone would like to admit."
+
+Why Weak Passwords Matter
+
+When a company suffers a data breach, the stolen information often includes usernames, email addresses, and passwords. Well-run companies store passwords in a scrambled form known as a hash, which makes them harder to read. But hashing is not a perfect shield. If the original password was short or predictable, automated cracking software can often reverse it in minutes or even seconds.
+
+Once a password is cracked, it rarely stays in one place. Stolen credential lists are traded and sold on underground forums, where criminals use them in a technique known as "credential stuffing." In these attacks, automated programs take email and password pairs from one breach and try them on dozens or hundreds of other websites, from online retailers to streaming services to banking portals.
+
+The technique succeeds because of a second widespread habit: password reuse. Surveys of internet users regularly find that a large share of people use the same password, or a minor variation of it, across multiple accounts. A breach at a little-known forum can therefore become a way into someone's email, and from there into nearly everything else, since email accounts are commonly used to reset other passwords.
+
+The Human Factor
+
+Researchers say the reasons behind weak password habits are largely practical. The average person now manages dozens of online accounts, each with its own rules about length, capital letters, numbers, and symbols. Remembering a unique, complex password for every one of them is, for most people, unrealistic.
+
+"People are not being lazy so much as being overwhelmed," said a university researcher who studies how people interact with security systems. "We've asked humans to memorize something that computers are much better at handling, and then we blame them when they take shortcuts."
+
+Those shortcuts tend to follow predictable patterns. Many people build passwords from names, birthdays, pet names, sports teams, or favorite words, then add a number or exclamation point at the end to satisfy website requirements. Attackers know this and build their guessing tools accordingly, testing common substitutions like replacing the letter "a" with the "@" symbol.
+
+The Business Risk
+
+The problem is not limited to individuals. Employees who reuse personal passwords at work can introduce risk into corporate networks, and many companies have learned that lesson the hard way. Investigators looking into major incidents have repeatedly found that compromised or easily guessed credentials played a role in giving intruders their first foothold.
+
+The financial consequences can be significant. Beyond the immediate cost of investigating and repairing a breach, organizations may face regulatory scrutiny, legal action, and lasting damage to customer trust. Smaller companies, which often lack dedicated security staff, can be hit especially hard.
+
+What Experts Recommend
+
+Security professionals offer a fairly consistent set of advice. The most important step, they say, is to use a different password for every account, so that one breach cannot cascade into many. Longer passwords are generally stronger than short, complicated ones, and many experts now favor "passphrases," which are strings of several unrelated words that are easy to remember but hard to guess.
+
+Password managers, which generate and store unique passwords for each site, are widely recommended as a practical way to avoid memorization altogether. Experts also urge people to turn on two-factor authentication wherever it is offered. This adds a second step to the login process, such as a code sent to a phone, so a stolen password alone is not enough to get in.
+
+Consumers can also check whether their email address has appeared in a known data breach using free tools provided by security researchers, and should change passwords promptly if it has.
+
+Ultimately, specialists say, better habits and better technology must work together. Until they do, the humble password is likely to remain the weakest link in digital security, and the first thing attackers try to break.
