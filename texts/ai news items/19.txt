@@ -1,0 +1,35 @@
+Physicists Close In on the Mystery of Dark Matter as Experiments Grow More Sensitive
+
+By Staff Science Correspondent
+
+For nearly a century, physicists have lived with an uncomfortable fact: the stars, planets, gas and dust that make up everything we can see account for only about five percent of the universe. The rest, according to the best available measurements, is made of two components that remain stubbornly invisible. About a quarter is dark matter, and the remainder is dark energy, a force thought to be driving the accelerating expansion of space itself.
+
+Of the two, dark matter is widely regarded as the more approachable puzzle, and researchers around the world are now pursuing it with an intensity not seen before.
+
+A Problem Hiding in Plain Sight
+
+The case for dark matter began in the 1930s, when Swiss astronomer Fritz Zwicky noticed that galaxies in the Coma Cluster were moving far too quickly to be held together by the gravity of their visible matter alone. Decades later, American astronomer Vera Rubin made careful measurements of how fast stars orbit within spiral galaxies. Stars at the outer edges were moving just as fast as those near the center, something that should not happen if only visible matter were present.
+
+The simplest explanation is that galaxies are embedded in enormous halos of unseen material that exerts gravitational pull but does not emit, absorb or reflect light. Since then, evidence has piled up from many directions. Light from distant galaxies is bent by unseen mass, a phenomenon called gravitational lensing. The faint afterglow of the Big Bang, known as the cosmic microwave background, carries patterns that match predictions only if dark matter is included. Computer simulations of how galaxies form also fail without it.
+
+The Hunt for a Particle
+
+Most physicists believe dark matter is made of a new kind of particle, one that interacts with ordinary matter only very weakly, if at all. For many years, the leading candidate has been the weakly interacting massive particle, or WIMP, a hypothetical particle that would fit neatly into several proposed extensions of the Standard Model of particle physics.
+
+Detecting one is an enormous challenge. If WIMPs exist, billions may pass through your body every second without any effect. To catch the rare occasion when one collides with an atomic nucleus, scientists have built detectors deep underground, shielded from cosmic rays by kilometers of rock. Experiments such as XENON1T in Italy and LUX in South Dakota use tanks of ultra-pure liquid xenon, watching for the tiny flash of light that a collision would produce.
+
+So far, none has found a confirmed signal. Each null result, however, narrows the range of possibilities, and each new generation of detector is far more sensitive than the last. Larger xenon experiments now being planned will hold several tonnes of the liquid and probe interactions thousands of times weaker than earlier searches.
+
+Looking Beyond the WIMP
+
+The lack of a definitive detection has prompted some researchers to broaden the search. Axions, extremely light particles first proposed to solve a separate problem in the physics of the strong nuclear force, have emerged as a popular alternative. Experiments such as the Axion Dark Matter eXperiment at the University of Washington use powerful magnets and sensitive radio receivers to look for the faint conversion of axions into photons.
+
+Other ideas include sterile neutrinos, primordial black holes and entire hidden sectors of particles with their own forces. A small number of physicists argue that dark matter may not exist at all and that our understanding of gravity needs modification. Such theories, though, have struggled to explain the full range of observations, particularly the cosmic microwave background and the behavior of colliding galaxy clusters.
+
+Why It Matters
+
+Beyond satisfying curiosity, the stakes are high. Identifying dark matter would reshape cosmology and particle physics, and it would reveal how the universe assembled itself into the web of galaxies seen today. Historically, major discoveries in fundamental physics have often led to unexpected technologies, from medical imaging to the electronics that power modern life.
+
+Researchers caution that patience is essential. The Higgs boson took nearly five decades to find after it was first predicted. Dark matter, they note, has been inferred for less than a hundred years.
+
+"We know something is there," one physicist said. "The question is no longer whether dark matter exists, but what it is. The next decade of experiments may finally tell us."
