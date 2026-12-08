@@ -1,0 +1,35 @@
+How Your Credit Score Shapes What You Can Borrow, and What It Costs You
+
+For millions of Americans, a three-digit number quietly shapes some of the biggest financial decisions of their lives. Whether buying a home, financing a car, or simply qualifying for a credit card, a person's credit score often determines not only whether a lender says yes, but how much that yes will cost over time.
+
+Credit scores are numerical summaries of a person's credit history, designed to help lenders estimate the likelihood that a borrower will repay what they owe. The most widely used scoring models, including those developed by FICO and VantageScore, generally range from 300 to 850. Lenders typically group scores into broad tiers: scores below 580 are often considered poor, 580 to 669 fair, 670 to 739 good, 740 to 799 very good, and 800 and above exceptional. Each lender sets its own standards, but the general pattern holds across the industry: the higher the score, the better the terms.
+
+What goes into a score
+
+While the exact formulas are proprietary, FICO has publicly disclosed the major factors that influence its scores. Payment history carries the most weight, accounting for roughly 35 percent of a score. A pattern of late or missed payments can drag a score down significantly, while a long record of on-time payments builds it up. Amounts owed make up about 30 percent, with particular attention paid to credit utilization, the share of available revolving credit a person is currently using. Consumers who regularly carry balances near their credit limits tend to see lower scores than those who use a small fraction of what is available.
+
+The length of credit history contributes about 15 percent, rewarding borrowers with long-standing accounts. New credit and the mix of credit types, such as credit cards, auto loans, and mortgages, each account for about 10 percent. Opening several new accounts in a short period can temporarily lower a score, since it may signal financial stress to lenders.
+
+The real cost of a lower score
+
+The most tangible effect of a credit score is the interest rate a borrower is offered. Lenders view borrowers with lower scores as higher risk, and they compensate for that risk by charging more. The difference can be substantial over the life of a loan.
+
+Consider a 30-year fixed-rate mortgage. A borrower with a score in the top tier might qualify for a rate a full percentage point or more below what is offered to someone with a fair score. On a $250,000 loan, that gap can translate into tens of thousands of dollars in additional interest over three decades. Monthly payments are higher, too, which can affect whether a household can comfortably afford the home in the first place.
+
+The same dynamic plays out with auto loans and personal loans. Borrowers with excellent credit are often offered the lowest advertised rates, while those with poor credit may face rates several times higher, if they are approved at all. Credit cards follow a similar pattern, with annual percentage rates varying widely depending on the applicant's credit profile.
+
+Beyond interest rates
+
+Credit scores do not only affect loan pricing. Landlords frequently check credit when evaluating rental applications, and a low score may lead to a denial or a request for a larger security deposit. Utility companies and cellular providers sometimes require deposits from customers with limited or damaged credit. In many states, insurers use credit-based insurance scores as one factor in setting premiums for auto and homeowners policies. Some employers also review credit reports, with the applicant's permission, for certain positions, particularly those involving financial responsibility.
+
+Building and protecting a score
+
+Financial counselors generally offer similar advice for improving credit. Paying every bill on time is the single most important step, and setting up automatic payments or reminders can help prevent costly slip-ups. Keeping credit card balances low relative to limits, ideally below 30 percent of available credit, also helps. Older accounts should usually be kept open, since they contribute to the length of a person's credit history.
+
+For those with little or no credit history, options such as secured credit cards, which require a cash deposit as collateral, or becoming an authorized user on a family member's account can help establish a record.
+
+Consumers are also entitled to a free copy of their credit report from each of the three major bureaus, Equifax, Experian, and TransUnion, once every 12 months through AnnualCreditReport.com. Reviewing these reports for errors is important, as mistakes such as accounts that do not belong to the consumer or incorrectly reported late payments can unfairly lower a score. Errors can be disputed directly with the bureaus.
+
+A number worth understanding
+
+Credit scores are not a measure of a person's character or total wealth. They reflect borrowing and repayment behavior, and they can change over time. Still, because so many financial doors open or close based on that number, experts say understanding how it works is one of the most practical steps consumers can take toward lowering the cost of borrowing and strengthening their financial footing.
